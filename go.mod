@@ -1,4 +1,4 @@
-module github.com/tomohirosaito/url-shortner
+module github.com/tomohiro1232/url-shortner
 
 go 1.25.0
 

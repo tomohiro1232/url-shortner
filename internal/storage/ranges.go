@@ -8,7 +8,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/tomohirosaito/url-shortner/internal/shortcode"
+	"github.com/tomohiro1232/url-shortner/internal/shortcode"
 )
 
 // RangeStore allocates exclusive ID ranges from the code_ranges table.

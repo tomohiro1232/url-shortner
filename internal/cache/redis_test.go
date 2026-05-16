@@ -10,7 +10,7 @@ import (
 	"github.com/alicebob/miniredis/v2"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/tomohirosaito/url-shortner/internal/storage"
+	"github.com/tomohiro1232/url-shortner/internal/storage"
 )
 
 // fakeBackend is an in-memory Backend that counts calls, so tests can assert

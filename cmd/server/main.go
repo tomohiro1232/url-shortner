@@ -12,11 +12,11 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/tomohirosaito/url-shortner/internal/cache"
-	"github.com/tomohirosaito/url-shortner/internal/config"
-	internalhttp "github.com/tomohirosaito/url-shortner/internal/http"
-	"github.com/tomohirosaito/url-shortner/internal/shortcode"
-	"github.com/tomohirosaito/url-shortner/internal/storage"
+	"github.com/tomohiro1232/url-shortner/internal/cache"
+	"github.com/tomohiro1232/url-shortner/internal/config"
+	internalhttp "github.com/tomohiro1232/url-shortner/internal/http"
+	"github.com/tomohiro1232/url-shortner/internal/shortcode"
+	"github.com/tomohiro1232/url-shortner/internal/storage"
 )
 
 func main() {

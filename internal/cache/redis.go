@@ -17,7 +17,7 @@ import (
 	"github.com/redis/go-redis/v9"
 	"golang.org/x/sync/singleflight"
 
-	"github.com/tomohirosaito/url-shortner/internal/storage"
+	"github.com/tomohiro1232/url-shortner/internal/storage"
 )
 
 const (

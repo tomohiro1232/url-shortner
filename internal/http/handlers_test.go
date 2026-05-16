@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tomohirosaito/url-shortner/internal/storage"
+	"github.com/tomohiro1232/url-shortner/internal/storage"
 )
 
 type fakeStore struct {

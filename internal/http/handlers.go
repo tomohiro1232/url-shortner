@@ -11,8 +11,8 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/tomohirosaito/url-shortner/internal/storage"
-	urlvalidate "github.com/tomohirosaito/url-shortner/internal/url"
+	"github.com/tomohiro1232/url-shortner/internal/storage"
+	urlvalidate "github.com/tomohiro1232/url-shortner/internal/url"
 )
 
 // CodeGenerator hands out the next short code for system-generated URLs.
