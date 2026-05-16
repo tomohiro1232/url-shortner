@@ -1,0 +1,54 @@
+# ---- Go ----
+# Compiled binaries and the built server
+/server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test / coverage output
+*.test
+*.out
+coverage.*
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directory (vendored deps are committed only if intentionally vendored)
+# /vendor/
+
+# ---- IDE / Editors ----
+# JetBrains (GoLand, IntelliJ, etc.)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Vim / Emacs
+*~
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---- Environment / Secrets ----
+# DATABASE_URL, CODE_SALT, etc. should never be committed
+.env
+.env.*
+!.env.example
+
+# ---- Logs / Temp ----
+*.log
+tmp/
+*.tmp
